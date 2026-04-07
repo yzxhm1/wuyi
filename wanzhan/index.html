@@ -1,0 +1,188 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>23护理三班 | 毕业回忆录</title>
+  <meta name="description" content="23护理三班毕业回忆录网站，记录同窗时光、护理成长与青春合影。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="hero-backdrop"></div>
+    <nav class="topbar reveal">
+      <a class="brand" href="#top">
+        <span class="brand-mark">23</span>
+        <span class="brand-text">护理三班毕业回忆录</span>
+      </a>
+      <div class="nav-links">
+        <a href="#story">回忆章节</a>
+        <a href="#wall">回忆墙</a>
+        <a href="#goodbye">毕业寄语</a>
+      </div>
+    </nav>
+
+    <div class="hero-body">
+      <section class="hero-copy reveal">
+        <p class="eyebrow">Graduation Memoir</p>
+        <h1>23护理三班<br>把青春、课桌、白衣梦想<br>都留在这一页</h1>
+        <p class="hero-text">
+          这是属于 23护理三班 的毕业回忆录。我们把一张张照片、一段段同行和那些来不及细说的瞬间，
+          收进同一个网站里，让毕业不是结束，而是一场被认真保存的回望。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#wall">进入回忆墙</a>
+          <a class="button secondary" href="#story">翻开回忆录</a>
+        </div>
+      </section>
+
+      <aside class="hero-card reveal">
+        <p class="card-kicker">Cover Note</p>
+        <h2>从 2023 到毕业</h2>
+        <p>
+          从第一次走进教室，到一次次实训、考试、见习，再到把合影留在今天。护理三班的故事，写在彼此陪伴的三年里。
+        </p>
+        <div class="hero-stats">
+          <div>
+            <strong>43</strong>
+            <span>回忆照片</span>
+          </div>
+          <div>
+            <strong>3年</strong>
+            <span>同窗时光</span>
+          </div>
+          <div>
+            <strong>1页</strong>
+            <span>青春纪念</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section class="section story" id="story">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Memoir Chapters</p>
+        <h2>回忆录章节</h2>
+      </div>
+      <div class="story-grid">
+        <article class="story-card reveal">
+          <span class="story-index">01</span>
+          <h3>初见的班级</h3>
+          <p>刚入学时的我们或许青涩，但从自我介绍开始，这个班级就慢慢有了名字之外的温度和熟悉感。</p>
+        </article>
+        <article class="story-card reveal">
+          <span class="story-index">02</span>
+          <h3>练习与成长</h3>
+          <p>理论课、操作课、实训与考核，把紧张和笨拙一点点磨成了认真和笃定，也让护理这条路变得更清晰。</p>
+        </article>
+        <article class="story-card reveal">
+          <span class="story-index">03</span>
+          <h3>并肩的三年</h3>
+          <p>做作业、背知识点、互相提醒、一起拍照，那些看起来普通的日常，最后都成了最舍不得翻过去的页码。</p>
+        </article>
+      </div>
+
+      <div class="chapter-layout">
+        <figure class="chapter-photo reveal">
+          <img src="1.jpg" alt="23护理三班毕业背景合影">
+        </figure>
+        <div class="chapter-note reveal">
+          <p class="section-kicker">Class Note</p>
+          <h3>这一张背景图，就是我们的封面</h3>
+          <p>
+            我把文件夹里的 `1` 号图片作为整站封面背景，只放在首页首屏使用，让它承担“毕业回忆录封面”的角色，
+            而不是铺满整站。这样既保留了你指定的主视觉，也不会让整个页面被单张图片压住。
+          </p>
+          <p>
+            接下来的回忆墙，则会把 `2` 到 `44` 号照片全部收进去。它们不是简单排图，而是像一面可以翻看、聚焦、放大的青春墙。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wall" id="wall">
+      <div class="section-heading reveal wall-heading">
+        <div>
+          <p class="section-kicker">Memory Wall</p>
+          <h2>23护理三班回忆墙</h2>
+        </div>
+        <button class="button tertiary" id="shuffleWall" type="button">随机翻页</button>
+      </div>
+
+      <div class="wall-layout">
+        <aside class="spotlight reveal">
+          <button class="spotlight-photo" id="openSpotlight" type="button" aria-label="打开当前聚焦照片">
+            <img id="spotlightImage" src="2.jpg" alt="回忆墙当前聚焦照片">
+          </button>
+          <div class="spotlight-copy">
+            <p class="spotlight-counter" id="spotlightCounter">回忆 01 / 43</p>
+            <h3 id="spotlightTitle">回忆碎片 01</h3>
+            <p id="spotlightNote">把鼠标停在右侧照片上，或点击任意照片，就可以把它放到这里慢慢看。</p>
+          </div>
+          <div class="spotlight-actions">
+            <button class="button primary" id="openCurrent" type="button">放大查看</button>
+            <p>支持悬浮聚焦、点击打开、左右切换、键盘方向键切换。</p>
+          </div>
+        </aside>
+
+        <div class="wall-board reveal">
+          <div class="wall-grid" id="memoryWallGrid" aria-label="23护理三班回忆墙"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section passage">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Side Notes</p>
+        <h2>写在照片之间</h2>
+      </div>
+      <div class="passage-grid">
+        <article class="passage-card reveal">
+          <p>照片会停住一个瞬间，但回忆不会。它会在某次重看时，把当时的笑声、教室、座位和心情一起带回来。</p>
+        </article>
+        <article class="passage-card reveal">
+          <p>护理三班的意义，不只在毕业那天，而在于我们确实一起走过了一段会被反复提起的青春。</p>
+        </article>
+        <article class="passage-card reveal">
+          <p>很多年后，愿大家看到这面回忆墙，依然能准确想起自己在照片里站的位置，也想起身边的人。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section goodbye" id="goodbye">
+      <div class="goodbye-panel reveal">
+        <p class="section-kicker">Farewell</p>
+        <h2>毕业快乐，23护理三班</h2>
+        <p>
+          回忆录会停在这一页，但我们的故事不会。愿大家带着这三年的认真、温柔和专业，去成为很好的自己，
+          也愿这面回忆墙能一直替我们保留住此刻的青春。
+        </p>
+        <a class="button primary" href="#top">回到封面</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>23护理三班毕业回忆录</p>
+    <p id="footerDate"></p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="关闭预览">&#10005;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="上一张">&#8592;</button>
+    <div class="lightbox-panel">
+      <img id="lightboxImage" src="2.jpg" alt="回忆墙大图预览">
+      <div class="lightbox-copy">
+        <p id="lightboxCounter">回忆 01 / 43</p>
+        <h3 id="lightboxTitle">回忆碎片 01</h3>
+        <p id="lightboxNote">23护理三班的照片回忆预览。</p>
+      </div>
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="下一张">&#8594;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
